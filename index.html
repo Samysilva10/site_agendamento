@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmação de Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Confirmação de Agendamento</h1>
+    <form id="formAgendamento">
+      <label for="nome">Nome do Cliente:</label>
+      <input type="text" id="nome" placeholder="Ex: Sammyra" required>
+
+      <label for="telefone">Número do WhatsApp:</label>
+      <input type="tel" id="telefone" placeholder="11999998888" required>
+
+      <label for="dataHora">Data e Hora do Agendamento:</label>
+      <input type="datetime-local" id="dataHora" required>
+
+      <label for="endereco">Endereço:</label>
+      <input type="text" id="endereco" placeholder="Ex: Rua Exemplo, 123" required>
+
+      <button type="submit">Gerar Convite</button>
+    </form>
+
+    <h3>QR Code para confirmação</h3>
+    <div id="qrcode"></div>
+  </div>
+
+  <!-- Biblioteca QRCode -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
